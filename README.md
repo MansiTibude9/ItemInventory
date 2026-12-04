@@ -16,13 +16,13 @@ Targeting Industry:
 - Stock Marketing and trading platforms
 
 SDLC (Software Development Life Cycle): Different phases for development:
-1.Requirements 
-2.Specifications
-3.Analysis and Design
-4.Implementation
-5.Test
-6.Release
-7.Maintenance
+- Requirements
+- Specifications
+- Analysis and Design
+- Implementation
+- Test
+- Release
+- Maintenance
 
   
 
