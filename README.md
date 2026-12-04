@@ -15,7 +15,7 @@ Targeting Industry:
 - Millions of data will be there - for handling this we need to find the technology
 - Stock Marketing and trading platforms
 
-SDLC (Software Development Life Cycle): Different phases for development:
+SDLC (Software Development Life Cycle), Different phases for development:
 - Requirements
 - Specifications
 - Analysis and Design
