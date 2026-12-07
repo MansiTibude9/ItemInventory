@@ -24,6 +24,12 @@ SDLC (Software Development Life Cycle), Different phases for development:
 - Release
 - Maintenance
 
+  Deployment and Storage:
+  - Disk storage
+  - Virtual Machine accessibility
+  - Cloud storage
+  
+
   
 
 
