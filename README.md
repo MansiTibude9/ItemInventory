@@ -8,6 +8,7 @@ Database Features:
 - Managing millions of data  - distributed systems
 - Layered Architecture will be used for developing the application
 - Designing the database architecture - keeping in mind for making most efficient and high computing application
+- CRUD Operations performance, functions and methods
 
 Targeting Industry:
 - Warehouse management
